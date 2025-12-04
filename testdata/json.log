@@ -1,0 +1,10 @@
+{"timestamp":"2025-12-04T10:15:30Z","level":"info","message":"Application started","service":"api-gateway","version":"1.2.3"}
+{"timestamp":"2025-12-04T10:15:31Z","level":"debug","message":"Processing request","service":"api-gateway","request_id":"abc-123","method":"GET","path":"/api/users"}
+{"timestamp":"2025-12-04T10:15:32Z","level":"info","message":"User authenticated","service":"auth","user_id":42,"ip":"192.168.1.100"}
+{"timestamp":"2025-12-04T10:15:33Z","level":"warn","message":"Rate limit approaching","service":"api-gateway","requests_per_minute":95,"limit":100}
+{"timestamp":"2025-12-04T10:15:34Z","level":"error","message":"Database connection failed","service":"users-service","error":"connection refused","host":"db.internal","port":5432}
+{"timestamp":"2025-12-04T10:15:35Z","level":"info","message":"Cache hit","service":"products","cache_key":"products:page:1","ttl":300}
+{"timestamp":"2025-12-04T10:15:36Z","level":"error","message":"Payment processing failed","service":"payments","transaction_id":"txn-789","amount":99.99,"currency":"USD"}
+{"timestamp":"2025-12-04T10:15:37Z","level":"info","message":"Order created","service":"orders","order_id":12345,"items":3,"total":149.97}
+{"timestamp":"2025-12-04T10:15:38Z","level":"warn","message":"Deprecated API endpoint used","service":"api-gateway","path":"/v1/legacy","replacement":"/v2/modern"}
+{"timestamp":"2025-12-04T10:15:39Z","level":"info","message":"Health check passed","service":"api-gateway","uptime_seconds":86400,"memory_mb":512}
